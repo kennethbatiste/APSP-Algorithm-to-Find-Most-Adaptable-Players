@@ -3,7 +3,7 @@ import java.util.*;
 
 public class MostAdaptable {
 
-    public static void main(String[] args) throws Exception {
+    static void main() throws Exception {
         List<String> lines = Files.readAllLines(Path.of("roster.csv"));
 
         // Give each player an index
