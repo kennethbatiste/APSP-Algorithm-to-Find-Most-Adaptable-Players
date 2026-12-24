@@ -6,7 +6,7 @@ public class MostAdaptable {
     static void main() throws Exception {
         List<String> lines = Files.readAllLines(Path.of("roster.csv"));
 
-        // Give each player an index
+        // give each player an index
         List<String> players = new ArrayList<>();
         for (String line : lines) {
             String[] jersey = line.split(",");
